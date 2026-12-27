@@ -30,6 +30,19 @@ function includeHTML(callback) {
 }
 
 // --------------------------
+// Side Buttons
+// --------------------------
+function toggleBar(id) {
+	var bar = document.getElementById(id);
+	if (bar.style.display === "none") {
+		bar.style.display = "block";
+	}
+	else {
+		bar.style.display = "none";
+	}
+}
+
+// --------------------------
 // Stylize Pokémon types
 // --------------------------
 function stylizeTypes() {
@@ -136,10 +149,7 @@ function waveCollapse() {
 		"Hahaha, I guess not. That white hand on your shoulder... I'm just imagining it.",
 		"By the way, who is that standing behind you?",
 		"No, you're not the one...",
-		"You guys need some imagination.",
-		"But then again, life is a dream.",
 		"Hello, starlight...",
-		"Look at you go, I just adore you.",
 		"Shhh! Please walk quietly in the hallway!",
 		"I am Error.",
 		"I think you are lost. It’s got to be around here somewhere...",
